@@ -1,0 +1,16 @@
+{
+ "name": "කාවන්තිස්ස ගේම් එක",
+ "short_name": "කාවන්තිස්ස",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#1a2c22",
+ "theme_color": "#1a2c22",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
