@@ -2,7 +2,7 @@
 
 ගල්ගමුවේ කාවන්තිස්ස ඇතා වෙනුවෙන් හදපු සිංහල 3D browser game එකක්. Missions 24ක් සහ නිදහසේ ඇවිදින්න පුළුවන් ලොකු කැලයක් තියෙනවා.
 
-**Play කරන්න:** මේ repository එකේ GitHub Pages link එකට යන්න. Install කරන්න දෙයක් නෑ. Phone, tablet, computer ඕනම එකකින් play කරන්න පුළුවන්.
+**Play කරන්න:** මේ repository එකේ GitHub Pages link එකට යන්න. Install කරන්න දෙයක් නෑ. Phone, tablet, computer ඕනම එකකින් play කරන්න පුළුවන්. https://kawanthissaworld.github.io/kawanthissa-game/
 
 ## පාලනය
 
